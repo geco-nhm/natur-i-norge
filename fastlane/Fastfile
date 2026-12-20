@@ -343,15 +343,7 @@ platform :ios do
       build_app(gym_params)
     ensure
       UI.message("🧹 Restoring host keychains and deleting ephemeral build keychain...")
-      begin
-        delete_keychain(name: keychain_name)
-      rescue => e
-        UI.important("Ephemeral keychain cleanup notice: #{e.message}")
-      end
-      [keychain_name, "#{keychain_name}-db"].each do |fname|
-        fpath = File.join(keychains_dir, fname)
-        FileUtils.rm_f(fpath) if File.exist?(fpath)
-      end
+      scrub_keychain_residue!(keychain_name, keychains_dir)
       # Restore the original search-list snapshot — never hardcode login.keychain.
       sh("security list-keychains -d user -s #{original_keychains.shelljoin}") rescue nil unless original_keychains.empty?
     end
