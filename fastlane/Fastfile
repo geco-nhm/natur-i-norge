@@ -274,7 +274,6 @@ platform :ios do
       import_certificate(
         certificate_path: p12_path,
         certificate_password: p12_password,
-        keychain_name: keychain_name,
         keychain_path: keychain_path,
         keychain_password: keychain_password
       )

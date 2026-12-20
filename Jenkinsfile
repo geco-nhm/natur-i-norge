@@ -8,6 +8,6 @@ flutterPipeline(
     vault: [
         url: 'https://vault.internal.michaltorma.com',
         path: 'secret/data/mobile/apps/naturinorge_guide/android',
-        credentialsId: 'vault-token'
+        credentialsId: 'vault-approle'
     ]
 )
