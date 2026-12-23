@@ -52,9 +52,9 @@ dependencies:
   shared_preferences: ^2.5.2
   geolocator: ^14.0.2
   intl: ^0.20.2
-  flutter_map: ^8.2.0
-  flutter_map_cancellable_tile_provider: ^3.0.0
-  latlong2: ^0.9.1
+  flutter_map: ^8.4.0
+  flutter_map_cancellable_tile_provider: ^3.1.1
+  latlong2: ^0.10.1
   url_launcher: ^6.3.0
   firebase_core: ^3.15.2
   firebase_auth: ^5.7.0
