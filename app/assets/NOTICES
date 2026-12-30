@@ -1765,6 +1765,7 @@ camera_avfoundation
 camera_platform_interface
 camera_web
 cross_file
+cupertino_ui
 file_selector_linux
 file_selector_macos
 file_selector_platform_interface
@@ -1775,6 +1776,7 @@ image_picker_for_web
 image_picker_macos
 image_picker_platform_interface
 listen
+material_ui
 path_provider_android
 path_provider_foundation
 shared_preferences
