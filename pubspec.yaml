@@ -65,16 +65,16 @@ dependencies:
   crypto: ^3.0.6
   package_info_plus: ^9.0.1
 
+dependency_overrides:
+  record_use: 0.6.0
+  meta: 1.18.0
+  analyzer: 13.3.0
+
 dev_dependencies:
   integration_test:
     sdk: flutter
   flutter_test:
     sdk: flutter
-
-dependency_overrides:
-  record_use: 0.6.0
-  meta: 1.18.0
-  analyzer: 13.3.0
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
